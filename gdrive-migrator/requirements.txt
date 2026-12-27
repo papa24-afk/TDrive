@@ -1,0 +1,5 @@
+google-api-python-client>=2.108
+google-auth>=2.23
+telethon>=1.36
+cryptg>=0.4
+cryptography>=42
