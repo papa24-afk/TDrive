@@ -1,0 +1,20 @@
+{
+  "name": "tdrive-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "RELAY_KEY": {
+        "description": "A long private key that you make up, at least 20 letters and numbers. You enter the same key in TDrive under **Settings > Sharing**."
+      }
+    }
+  }
+}
