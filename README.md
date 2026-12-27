@@ -39,22 +39,14 @@ device.
 | **Trash, search, stars, categories** | Everything you expect from a cloud drive. |
 
 <div align="center">
-<img src="docs/phone-files.png" width="230" alt="Files on Android">
-<img src="docs/phone-photos.png" width="230" alt="Photos on Android">
-<img src="docs/phone-backup.png" width="230" alt="Phone backup">
+<img src="docs/phone-files.png" width="31%" alt="Files on Android">
+<img src="docs/phone-photos.png" width="31%" alt="Photos on Android">
+<img src="docs/phone-backup.png" width="31%" alt="Phone backup">
 </div>
 
 ## How it works
 
-```mermaid
-flowchart LR
-    A[Your file] --> B[Split into 20 MB pieces]
-    B --> C[Encrypted on your device]
-    C --> D[(Your Telegram<br>Saved Messages)]
-    D --> E[Your PC, phone<br>and T: drive]
-    E -. only when you share .-> F[Your Cloudflare relay]
-    F -.-> G[People with the link]
-```
+<div align="center"><img src="docs/how-it-works.svg" width="900" alt="A file is split into 20 MB pieces, encrypted with your password and stored in your Telegram. Your devices read it from there. Shared files go through your own Cloudflare relay."></div>
 
 1. **Split.** A file is read in 20 MB pieces, so even very large files need little memory.
 2. **Encrypt.** Each piece is locked with a key made from your TDrive password. Telegram only ever stores scrambled data.
